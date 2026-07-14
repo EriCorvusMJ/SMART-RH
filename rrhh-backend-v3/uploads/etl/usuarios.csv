@@ -1,0 +1,4 @@
+id,nombre,apellido,correo,rol_id
+1,Admin,Principal,admin@empresa.com,1
+22,BRANDON,BERNAL MEDINA,al222310320@gmail.com,2
+29,Felipe,serrano,felipe@gmail.com,2

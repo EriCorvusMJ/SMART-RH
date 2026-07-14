@@ -1,0 +1,2 @@
+id,usuario_id,salario_base,deducciones,bonos,total,estado,periodo_inicio,periodo_fin
+13,22,20000.00,5000.00,3000.00,18000.00,pagado,Fri May 01 2026 00:00:00 GMT-0600 (hora estándar central),Sun May 31 2026 00:00:00 GMT-0600 (hora estándar central)
